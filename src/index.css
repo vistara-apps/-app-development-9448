@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: hsl(210, 15%, 8%);
+  color: hsl(210, 20%, 90%);
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.gradient-border {
+  position: relative;
+  background: linear-gradient(135deg, hsl(210, 80%, 50%), hsl(130, 70%, 50%));
+  border-radius: 8px;
+  padding: 1px;
+}
+
+.gradient-border > div {
+  background: hsl(210, 15%, 12%);
+  border-radius: 7px;
+  height: 100%;
+  width: 100%;
+}
